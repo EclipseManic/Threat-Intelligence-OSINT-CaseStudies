@@ -1,8 +1,32 @@
-# Threat Intelligence and OSINT Case Studies
+<div align="center">
+  <img src="https://img.shields.io/badge/studies-4-informational?style=for-the-badge" alt="4 case studies"/>
+  <img src="https://img.shields.io/badge/discipline-OSINT%20%C2%B7%20threat%20intelligence-6A4C93?style=for-the-badge" alt="OSINT and threat intelligence"/>
+  <img src="https://img.shields.io/badge/method-evidence--led-0A9EDC?style=for-the-badge" alt="Evidence-led"/>
+  <br/>
+  <img src="https://img.shields.io/badge/license-CC--BY--4.0-lightgrey?style=for-the-badge" alt="CC BY 4.0"/>
+  <img src="https://img.shields.io/badge/tools-Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python"/>
+</div>
 
-Four evidence-led investigations into cybercrime markets, exploit claims, state-linked threat activity, and brand exposure.
+<br/>
+
+<div align="center">
+  <h1>🌐 Threat Intelligence &amp; OSINT Case Studies</h1>
+  <p><strong>Four evidence-led investigations into cybercrime markets, exploit claims, state-linked activity, and brand exposure.</strong><br/>
+  Every judgment separated into what was observed, reported, claimed, and assessed.</p>
+</div>
+
+<table align="center">
+<tr>
+<td align="center" width="25%"><b>💰 Markets</b><br/><sub>How intrusions are sold as services</sub></td>
+<td align="center" width="25%"><b>🧪 Exploit claims</b><br/><sub>Repackaged code or a real 0-day?</sub></td>
+<td align="center" width="25%"><b>🎭 Attribution</b><br/><sub>Hacktivist or state-linked?</sub></td>
+<td align="center" width="25%"><b>🛡️ Brand exposure</b><br/><sub>Impersonation or false positive?</sub></td>
+</tr>
+</table>
 
 These case studies began as solutions to a take-home threat-intelligence assessment. I independently collected and evaluated public evidence, developed the analytical judgments, and later expanded the work into a portfolio because the research was challenging, practical, and valuable to my development as an analyst.
+
+---
 
 ## Start Here
 
